@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Review notes",
+    "description": "Annotate previewed files and turn the notes into one review request for the agent. Select text in a file preview, then right-click and choose \"Add note\", or click the comment icon in the preview header. Describe the change, pick a change kind or type your own action, optionally attach workspace files as references, and save. A compact review bar above the composer expands the list and offers \"Draft\" or \"Send\". Each note carries the file path, line range, quoted text, and references, so the agent re-locates the spot instead of you rewriting the prompt. Notes live in this browser only, and the generated message is the durable record. The plugin never edits files; a Word or Excel preview is a converted render, so such a note anchors to its quoted text rather than a line number. Right-click interception applies only inside a document preview tab while text is selected."
+  }
+}
