@@ -17,9 +17,10 @@ review request. This replaces "re-locate the spot and rewrite the prompt" with
 3. Write what should change, choose a change kind (改写 / 删除 / 插入 / 提问) or
    **自定义** and type your own action, optionally attach reference files from the
    workspace, then save.
-4. A compact bar sits directly above the composer: click the chip to expand the
-   list, **生成指令** to draft the request in the input (edit it, then press Enter),
-   or **发送** to draft and send it in one step.
+4. The review bar sits directly above the composer and reads
+   `审阅批注 · N 条待处理 | 展开`: **生成修改指令** drafts the request in the input
+   (edit it, then press Enter), **生成并发送** drafts and sends it in one step,
+   and **展开** opens the list of notes.
 5. **↗** on a note re-opens the file at its line when the preview supports
    source-line navigation (plain text and code do; Markdown does not).
 
@@ -51,8 +52,8 @@ directory works too while developing.
 
 ## Publishing (maintainer notes)
 
-1. Create a public repository named `dsh-review-notes` and push this directory;
-   replace `csp31916` in `package.json` (`repository`, `homepage`) and `LICENSE`.
+1. Create a public repository named `dsh-review-notes` and publish this
+   directory; this repository is the reference.
 2. Add the GitHub topic `dsh-plugin` so community catalogs can discover it.
 3. Tag the release: `git tag v0.2.0 && git push --tags`.
 4. Publish the exact commit: `git rev-parse HEAD`, then hand out
@@ -134,8 +135,8 @@ credentials, query, or fragment.
 给预览中的文件加批注，再把所有批注一次转成给 Agent 的修改指令。两种入口：在预览里
 选中文字后右键，菜单里多出「批注」（同时保留「复制」）；或点预览头部的批注图标。
 编辑框里可以写批注、选改动方式（也支持「自定义」自己写一条），并可从工作区挂参考
-文件。输入框正上方有一条紧凑的批注栏：点开列表，用「生成指令」填入输入框或「发送」
-直接发出。
+文件。输入框正上方是批注栏：`审阅批注 · N 条待处理 | 展开`，右侧「生成修改指令」填入
+输入框、「生成并发送」直接发出。
 
 限制：批注只存在本浏览器；插件不改文件；右键接管只在文档预览标签页内、且有选中
 文字时生效；Word/Excel 预览是转换渲染，批注通常只有原文引用而没有行号。
