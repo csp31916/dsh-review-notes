@@ -40,9 +40,11 @@ dsh plugin add git+https://github.com/csp31916/dsh-review-notes.git#v0.2.0
 ```
 
 A tag is convenient; pin the full commit when a catalog or a stricter setup
-requires one (the market index does). Release `v0.2.0` is commit
-`073fbfda536d10a084978e1514de39356993b41e`; later releases record their own
-commit here.
+requires one (the market index does). To read the commit a tag points at:
+
+```
+git ls-remote --tags https://github.com/csp31916/dsh-review-notes.git v0.2.0
+```
 
 In the desktop app, use **Plugins → Add plugin** with the same spec. A local
 directory works too while developing.
